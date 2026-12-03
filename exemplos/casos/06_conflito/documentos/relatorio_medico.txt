@@ -1,0 +1,20 @@
+RELATÓRIO MÉDICO
+
+Paciente: Sebastião Ribeiro Nogueira     Data de nascimento: 15/09/1949     Sexo: Masculino
+
+Diagnóstico: Fibrilação atrial permanente não valvar.
+CID-10: I48.2
+
+Paciente de 77 anos, hipertenso e diabético, com fibrilação atrial permanente diagnosticada em 2023. Escore CHA2DS2-VASc de 4 e HAS-BLED de 2. Em uso de varfarina desde 2023, com dificuldade de manter o INR na faixa terapêutica (tempo na faixa terapêutica estimado em 40%) por difícil acesso ao controle laboratorial.
+
+Exames complementares:
+- Eletrocardiograma (02/10/2026): fibrilação atrial com resposta ventricular controlada.
+- Ecocardiograma (10/2026): átrio esquerdo aumentado, sem valvopatia significativa.
+- Creatinina 1,0 mg/dL; clearance estimado 68 mL/min.
+
+Tratamentos prévios: varfarina 5 mg/dia desde 2023, com INR lábil.
+
+Solicito rivaroxabana 20 mg, 1 comprimido por via oral uma vez ao dia, junto à refeição, de uso contínuo.
+
+Terenos, 05 de outubro de 2026.
+Dr. Fábio Cunha Barreto — Cardiologista — CRM-MS 66778

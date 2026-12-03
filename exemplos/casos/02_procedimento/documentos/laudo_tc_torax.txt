@@ -1,0 +1,9 @@
+Exame: Tomografia computadorizada de tórax com contraste
+Paciente: JOSE CARLOS FERREIRA LIMA
+Clínica de Imagem Horizonte Fictício
+
+Massa sólida espiculada no lobo superior direito medindo 3,8 x 3,1 cm.
+Linfonodo hilar direito de 1,4 cm no menor eixo. Sem derrame pleural.
+Impressão diagnóstica: lesão expansiva pulmonar suspeita de neoplasia primária, com linfonodomegalia hilar ipsilateral.
+
+10/10/2026

@@ -1,0 +1,11 @@
+{
+  "nt_numero": "4106",
+  "data_solicitacao": "2026-11-18",
+  "prazo": "2026-12-02",
+  "urgente": false,
+  "processo": {"numero": "0800999-55.2026.8.12.0047", "vara": "Vara Única", "comarca": "Terenos", "esfera": "Justiça Estadual"},
+  "requerido": "Município de Terenos",
+  "paciente": {"nome": "Sebastião Ribeiro Nogueira", "data_nascimento": "1949-09-15", "sexo": "Masculino", "cidade": "Terenos"},
+  "representacao": {"tipo": "advogado", "nome": "Gustavo Amaral Freitas", "oab": "MS 55667"},
+  "tecnologias": [{"tipo": "medicamento", "descricao": "Rivaroxabana 20 mg"}]
+}

@@ -1,0 +1,9 @@
+Exame: Ecocardiograma transtorácico
+Paciente: Maria A. S. Oliveira     Idade: 65 anos
+Laboratório Coração Fictício — Campo Grande/MS
+
+Ventrículo esquerdo dilatado, com hipocinesia difusa.
+Fração de ejeção (Simpson): 30%.
+Conclusão: disfunção sistólica do ventrículo esquerdo de grau moderado a importante.
+
+05/09/2026 — Dr. Ricardo Alves Pinheiro — CRM-MS 54321

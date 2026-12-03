@@ -1,0 +1,10 @@
+SOLICITAÇÃO DE PROCEDIMENTO
+
+Paciente: José Carlos Ferreira Lima
+
+1) Procedimento: Tomografia por emissão de pósitrons (PET-CT) com FDG-18F
+Quantidade: 1 exame
+Indicação: estadiamento de adenocarcinoma de pulmão (CID-10 C34.1)
+
+Data: 01/11/2026
+Dr. Antônio Batista Rocha — CRM-MS 22334

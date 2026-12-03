@@ -1,0 +1,11 @@
+{
+  "nt_numero": "4103",
+  "data_solicitacao": "2026-11-05",
+  "prazo": "2026-11-30",
+  "urgente": false,
+  "processo": {"numero": "0803456-78.2026.8.12.0021", "vara": "Vara da Fazenda Pública e de Registros Públicos", "comarca": "Três Lagoas", "esfera": "Justiça Estadual"},
+  "requerido": "Município de Três Lagoas",
+  "paciente": {"nome": "Benedita Rosa Cardoso", "data_nascimento": "1938-01-09", "sexo": "Feminino", "cidade": "Três Lagoas"},
+  "representacao": {"tipo": "Defensoria Pública", "nome": "", "oab": ""},
+  "tecnologias": [{"tipo": "produto", "descricao": "Fraldas geriátricas descartáveis tamanho G"}]
+}

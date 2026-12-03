@@ -1,0 +1,11 @@
+{
+  "nt_numero": "4101",
+  "data_solicitacao": "2026-11-10",
+  "prazo": "2026-11-25",
+  "urgente": false,
+  "processo": {"numero": "0812345-67.2026.8.12.0001", "vara": "1ª Vara do Juizado Especial da Saúde", "comarca": "Campo Grande", "esfera": "Justiça Estadual"},
+  "requerido": "Município de Campo Grande e Estado de Mato Grosso do Sul",
+  "paciente": {"nome": "Maria Aparecida dos Santos Oliveira", "data_nascimento": "1961-03-14", "sexo": "Feminino", "cidade": "Campo Grande"},
+  "representacao": {"tipo": "Defensoria Pública", "nome": "", "oab": ""},
+  "tecnologias": [{"tipo": "medicamento", "descricao": "Dapagliflozina 10 mg"}]
+}

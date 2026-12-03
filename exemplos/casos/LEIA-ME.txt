@@ -1,0 +1,15 @@
+CASOS FICTÍCIOS PARA TESTE DO e-SANT (FASE 0)
+
+Todos os nomes, documentos, números (CPF, RG, cartão SUS, processo, OAB, CRM),
+endereços, telefones e serviços de saúde destes arquivos são INVENTADOS.
+Qualquer semelhança com pessoas reais é coincidência.
+
+01_medicamento          caso completo (dapagliflozina, insuficiência cardíaca)
+02_procedimento         PET-CT para estadiamento de câncer de pulmão
+03_produto              fraldas geriátricas (doença de Alzheimer)
+04_varias_tecnologias   insulina glargina + tiras reagentes (criança com DM1);
+                        dose divergente entre a receita e o relatório
+05_lacunas              canabidiol; relatório sem data e sem CRM, sem exames,
+                        sem tratamentos prévios e receita sem posologia
+06_conflito             rivaroxabana; o requerido consta da lista DEMONSTRATIVA
+                        de clientes (clientes_demo.json)

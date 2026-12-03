@@ -1,0 +1,32 @@
+RELATÓRIO MÉDICO
+
+Paciente: Maria Aparecida dos Santos Oliveira     Data de nascimento: 14/03/1961     Sexo: Feminino
+CPF: 123.456.789-09
+Cartão SUS: 898 0012 3456 7890
+Endereço: Rua das Acácias Fictícias, 1234, Bairro Jardim Imaginário, Campo Grande/MS
+Telefone: (67) 99876-5432
+
+Diagnóstico: Insuficiência cardíaca com fração de ejeção reduzida, classe funcional NYHA III.
+CID-10: I50.0
+
+Paciente de 65 anos, acompanhada no Ambulatório de Cardiologia do Hospital Santa Esperança desde 2021, com dispneia aos médios esforços e duas internações por descompensação nos últimos 12 meses (a última em 02/08/2026).
+
+Exames complementares:
+- Ecocardiograma transtorácico (05/09/2026): fração de ejeção do ventrículo esquerdo de 30% (Simpson), disfunção sistólica moderada a importante.
+- NT-proBNP (05/09/2026): 2.850 pg/mL.
+- Creatinina 1,1 mg/dL; TFG estimada 54 mL/min/1,73m².
+
+Tratamentos prévios:
+- Enalapril 10 mg 2x/dia, há 4 anos, em uso.
+- Carvedilol 25 mg 2x/dia, há 4 anos, em uso.
+- Espironolactona 25 mg/dia, há 2 anos, em uso.
+- Furosemida 40 mg/dia.
+Mantém sintomas apesar do tratamento otimizado disponível no SUS.
+
+Solicito dapagliflozina 10 mg, 1 comprimido por via oral uma vez ao dia, de uso contínuo, para redução do risco de internação por insuficiência cardíaca e de óbito cardiovascular.
+A paciente foi atendida pela filha Joana Oliveira Ramos, que a acompanha nas consultas.
+
+Campo Grande, 12 de setembro de 2026.
+
+Dra. Fernanda Lima Duarte
+Cardiologista — CRM-MS 12345 — RQE 6789

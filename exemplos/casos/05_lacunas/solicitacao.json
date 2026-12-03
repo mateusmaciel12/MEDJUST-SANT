@@ -1,0 +1,11 @@
+{
+  "nt_numero": "4105",
+  "data_solicitacao": "2026-11-16",
+  "prazo": "2026-11-21",
+  "urgente": true,
+  "processo": {"numero": "0807890-12.2026.8.12.0008", "vara": "2ª Vara Cível", "comarca": "Corumbá", "esfera": "Justiça Estadual"},
+  "requerido": "Município de Corumbá",
+  "paciente": {"nome": "Larissa Monteiro Albuquerque", "data_nascimento": "2004-11-30", "sexo": "Feminino", "cidade": "Corumbá"},
+  "representacao": {"tipo": "advogado", "nome": "Renata Vasconcelos Lopes", "oab": "MS 11223"},
+  "tecnologias": [{"tipo": "medicamento", "descricao": "Canabidiol 200 mg/mL solução oral"}]
+}

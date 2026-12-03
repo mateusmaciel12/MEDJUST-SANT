@@ -1,0 +1,14 @@
+{
+  "nt_numero": "4104",
+  "data_solicitacao": "2026-11-14",
+  "prazo": "2026-11-28",
+  "urgente": false,
+  "processo": {"numero": "0805678-90.2026.8.12.0019", "vara": "Vara da Infância e da Juventude", "comarca": "Ponta Porã", "esfera": "Justiça Estadual"},
+  "requerido": "Município de Ponta Porã e Estado de Mato Grosso do Sul",
+  "paciente": {"nome": "Pedro Henrique Gonçalves Souza", "data_nascimento": "2017-05-03", "sexo": "Masculino", "cidade": "Ponta Porã"},
+  "representacao": {"tipo": "Ministério Público", "nome": "", "oab": ""},
+  "tecnologias": [
+    {"tipo": "medicamento", "descricao": "Insulina glargina 100 UI/mL"},
+    {"tipo": "produto", "descricao": "Tiras reagentes para glicemia capilar"}
+  ]
+}

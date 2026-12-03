@@ -1,0 +1,22 @@
+RELATÓRIO MÉDICO — ONCOLOGIA
+
+Paciente: José Carlos Ferreira Lima     DN: 22/07/1958     Sexo: Masculino
+Prontuário: 2026-55871
+
+Diagnóstico: Adenocarcinoma de pulmão (lobo superior direito), estadiamento clínico inicial cT2a cN1 M0 (estádio IIB) pela tomografia.
+CID-10: C34.1
+
+Paciente de 68 anos, tabagista de 40 maços-ano, com nódulo pulmonar de 3,8 cm identificado em março de 2026. Biópsia por broncoscopia em 20/10/2026 confirmou adenocarcinoma.
+
+Exames complementares:
+- TC de tórax com contraste (10/10/2026): massa de 3,8 cm no lobo superior direito e linfonodo hilar direito de 1,4 cm.
+- Anatomopatológico (24/10/2026): adenocarcinoma invasivo, padrão acinar.
+- RM de crânio (30/10/2026): sem lesões secundárias.
+
+Tratamentos prévios: nenhum tratamento oncológico até o momento (paciente virgem de tratamento).
+
+Solicito PET-CT com FDG-18F para estadiamento mediastinal e pesquisa de doença à distância, uma vez que o paciente é candidato a ressecção cirúrgica com intenção curativa. A demora no estadiamento pode comprometer a janela de tratamento curativo, com risco de progressão da doença.
+
+Dourados, 01/11/2026.
+Dr. Antônio Batista Rocha — Oncologista Clínico — CRM-MS 22334
+Centro de Oncologia Vida Fictícia

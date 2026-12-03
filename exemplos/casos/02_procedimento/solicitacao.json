@@ -1,0 +1,11 @@
+{
+  "nt_numero": "4102",
+  "data_solicitacao": "2026-11-12",
+  "prazo": "2026-11-19",
+  "urgente": true,
+  "processo": {"numero": "0801122-33.2026.8.12.0002", "vara": "6ª Vara Cível", "comarca": "Dourados", "esfera": "Justiça Estadual"},
+  "requerido": "Estado de Mato Grosso do Sul",
+  "paciente": {"nome": "José Carlos Ferreira Lima", "data_nascimento": "1958-07-22", "sexo": "Masculino", "cidade": "Dourados"},
+  "representacao": {"tipo": "advogado", "nome": "Paulo Henrique Moraes Teixeira", "oab": "MS 98765"},
+  "tecnologias": [{"tipo": "procedimento", "descricao": "Tomografia por emissão de pósitrons (PET-CT) com FDG-18F"}]
+}
